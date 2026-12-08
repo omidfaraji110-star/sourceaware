@@ -1,5 +1,7 @@
 # sourceaware
 
+[![tests](https://github.com/omidfaraji110-star/sourceaware/actions/workflows/tests.yml/badge.svg)](https://github.com/omidfaraji110-star/sourceaware/actions/workflows/tests.yml)
+
 Source-aware validation, selection tests and source-calibrated conformal bounds for machine-learning models
 trained on **literature-compiled, multi-source databases** (concrete mixes, alloys, catalysts and the like).
 
