@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and the software."
+title: "sourceaware: source-aware validation and reliability-checked design for literature-compiled materials databases"
+version: 0.1.0
+date-released: 2026-12-08
+license: MIT
+authors:
+  - name: "[Author names to be added]"
+preferred-citation:
+  type: article
+  title: "Source-aware validation and reliability-constrained design for machine-learning mix design from literature-compiled databases: a 3D concrete printing case study"
+  authors:
+    - name: "[Author names to be added]"
+  journal: "AI in Civil Engineering (submitted)"
+  year: 2026
