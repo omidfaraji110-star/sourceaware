@@ -1,8 +1,8 @@
 name: publish
-# Runs when a version tag (v*) is pushed. Uses PyPI trusted publishing (no token stored).
+# Runs when a GitHub release is published. Uses PyPI trusted publishing (no token stored).
 on:
-  push:
-    tags: ["v*"]
+  release:
+    types: [published]
 jobs:
   build:
     runs-on: ubuntu-latest
