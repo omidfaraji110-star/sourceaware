@@ -1,5 +1,7 @@
 # sourceaware
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25005746.svg)](https://doi.org/10.5281/zenodo.25005746)
+[![PyPI](https://img.shields.io/pypi/v/sourceaware.svg)](https://pypi.org/project/sourceaware/)
 [![tests](https://github.com/omidfaraji110-star/sourceaware/actions/workflows/tests.yml/badge.svg)](https://github.com/omidfaraji110-star/sourceaware/actions/workflows/tests.yml)
 
 Source-aware validation, selection tests and source-calibrated conformal bounds for machine-learning models
@@ -21,7 +23,7 @@ overstates what a new laboratory can expect, and an optimiser built on such a mo
 ## Install
 
 ```bash
-pip install sourceaware            # once released on PyPI
+pip install sourceaware
 # or from the repository
 pip install -e .
 ```
