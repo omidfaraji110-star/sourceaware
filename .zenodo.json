@@ -3,5 +3,5 @@
   "upload_type": "software",
   "license": "MIT",
   "keywords": ["machine learning", "concrete", "mix design", "conformal prediction", "grouped cross-validation", "3D concrete printing"],
-  "creators": [{"name": "[Author names to be added]"}]
+  "creators": [{"name": "sourceaware contributors"}]
 }

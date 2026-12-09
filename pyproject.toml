@@ -9,7 +9,7 @@ description = "Source-aware validation, selection tests and source-calibrated co
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
-authors = [{name = "[Author names to be added]"}]
+authors = [{name = "sourceaware contributors"}]
 keywords = ["machine learning", "concrete", "mix design", "conformal prediction", "grouped cross-validation", "materials informatics"]
 classifiers = [
   "Programming Language :: Python :: 3",
